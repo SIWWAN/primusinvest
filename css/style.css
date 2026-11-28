@@ -273,10 +273,15 @@ a { color: inherit; text-decoration: none; }
   align-items: start;
 }
 
+.about-portrait {
+  min-width: 0;
+}
+
 .about-portrait .placeholder-image { aspect-ratio: 4/5; margin-bottom: 1rem; }
 
 .portrait-img {
   width: 100%;
+  max-width: 100%;
   aspect-ratio: 4/5;
   object-fit: cover;
   object-position: top center;
