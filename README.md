@@ -10,15 +10,13 @@ to preview, or run a local server, e.g. `python3 -m http.server` from this folde
 
 Search the code for `TODO` to find every spot, or use this list:
 
-- **Images** &ndash; three placeholders are currently styled gray boxes:
+- **Images** &ndash; two still need to be swapped in:
   - `hero-image` in `index.html` (Start section) &rarr; the Chamonix shopfront photo.
-  - `about-portrait` in `index.html` (Om Johan section) &rarr; a portrait of Johan.
+  - ~~`about-portrait`~~ &rarr; done, using `assets/Johan_Siwers_Headshot.jpeg`.
   - The mountain + flame symbol is a simple placeholder SVG (`assets/favicon.svg` and
     the inline `#primus-mark` symbol in `index.html`) standing in for the final logo.
-- **Engagemang section** &ndash; each card (Recapex, PRJM, PES, Norrstigen, DHS Venture
-  Partners, Supermarket.vc, J12) has a placeholder sentence and a `#` link.
-- **LinkedIn link** &ndash; the Kontakt section's LinkedIn button points to `#`.
-- **Org.nr** &ndash; the footer has `org.nr [fyll i]`.
+- **Engagemang section** &ndash; PRJM and PES still have a placeholder sentence and a `#`
+  link (the rest are filled in).
 
 ## Domain setup (replaces the Google Sites steps in the brief)
 
