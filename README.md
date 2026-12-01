@@ -15,8 +15,6 @@ Search the code for `TODO` to find every spot, or use this list:
   - ~~`about-portrait`~~ &rarr; done, using `assets/sm-johan-768x1024.webp`.
   - The mountain + flame symbol is a simple placeholder SVG (`assets/favicon.svg` and
     the inline `#primus-mark` symbol in `index.html`) standing in for the final logo.
-- **Engagemang section** &ndash; PRJM and PES still have a placeholder sentence and a `#`
-  link (the rest are filled in).
 
 ## Domain setup (replaces the Google Sites steps in the brief)
 
