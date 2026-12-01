@@ -10,9 +10,9 @@ to preview, or run a local server, e.g. `python3 -m http.server` from this folde
 
 Search the code for `TODO` to find every spot, or use this list:
 
-- **Images** &ndash; two still need to be swapped in:
-  - `hero-image` in `index.html` (Start section) &rarr; the Chamonix shopfront photo.
-  - ~~`about-portrait`~~ &rarr; done, using `assets/Johan_Siwers_Headshot.jpeg`.
+- **Images**:
+  - ~~`hero-image`~~ &rarr; done, using `assets/chamonix.jpg`.
+  - ~~`about-portrait`~~ &rarr; done, using `assets/sm-johan-768x1024.webp`.
   - The mountain + flame symbol is a simple placeholder SVG (`assets/favicon.svg` and
     the inline `#primus-mark` symbol in `index.html`) standing in for the final logo.
 - **Engagemang section** &ndash; PRJM and PES still have a placeholder sentence and a `#`

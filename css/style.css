@@ -175,6 +175,9 @@ a { color: inherit; text-decoration: none; }
 .hero-image {
   position: absolute;
   inset: 0;
+  background-image: url('../assets/chamonix.jpg');
+  background-size: cover;
+  background-position: center;
 }
 
 .hero-scrim {
