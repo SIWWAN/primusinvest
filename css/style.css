@@ -339,7 +339,7 @@ a { color: inherit; text-decoration: none; }
 }
 
 .logo-marquee:hover .logo-track,
-.logo-marquee:focus-within .logo-track {
+.logo-marquee:has(:focus-visible) .logo-track {
   animation-play-state: paused;
 }
 
