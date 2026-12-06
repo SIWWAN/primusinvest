@@ -12,9 +12,31 @@ Search the code for `TODO` to find every spot, or use this list:
 
 - **Images**:
   - ~~`hero-image`~~ &rarr; done, using `assets/chamonix.jpg`.
-  - ~~`about-portrait`~~ &rarr; done, using `assets/sm-johan-768x1024.webp`.
-  - The mountain + flame symbol is a simple placeholder SVG (`assets/favicon.svg` and
-    the inline `#primus-mark` symbol in `index.html`) standing in for the final logo.
+  - ~~`about-portrait`~~ &rarr; done, using `assets/sm-johan-768x1024.webp` (section currently
+    commented out in `index.html`, see below).
+  - The header/hero/footer mark and favicon are currently a trial logo
+    (`assets/primus-symbol-test2.svg` / `assets/favicon.png`). The original placeholder
+    SVG symbol is still defined (unused) in `index.html` for easy revert.
+
+## Om Johan section
+
+The "Om Johan" section is temporarily commented out in `index.html` (search for
+`OM JOHAN`). Remove the surrounding `<!-- -->` to bring it back, and renumber the
+`FIG.` labels in the following sections accordingly.
+
+## Investeringar logo band
+
+The "Investeringar" section (`#investeringar`) shows portfolio company logos in an
+auto-scrolling band. Logo files live in `assets/logos/` (downloaded locally, not linked
+to the companies' own servers). To add/remove a company:
+
+1. Add/remove its logo file in `assets/logos/`.
+2. Update the real (first, non-`aria-hidden`) `.logo-pass` list in `index.html`.
+3. Mirror the same change in every duplicated `.logo-pass` (marked `aria-hidden="true"`)
+   &ndash; there are 6 total passes, which keeps the strip wide enough to loop seamlessly
+   even on ultra-wide monitors.
+4. If you change the number of passes, update the `-16.6667%` value (`100% / passes`) in
+   the `@keyframes logo-scroll` rule in `css/style.css`.
 
 ## Domain setup (replaces the Google Sites steps in the brief)
 
