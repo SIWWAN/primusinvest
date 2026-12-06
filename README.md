@@ -11,12 +11,23 @@ to preview, or run a local server, e.g. `python3 -m http.server` from this folde
 Search the code for `TODO` to find every spot, or use this list:
 
 - **Images**:
-  - ~~`hero-image`~~ &rarr; done, using `assets/chamonix.jpg`.
-  - ~~`about-portrait`~~ &rarr; done, using `assets/sm-johan-768x1024.webp` (section currently
-    commented out in `index.html`, see below).
+  - ~~`hero-image`~~ &rarr; done, using `assets/images/chamonix.jpg`.
+  - ~~`about-portrait`~~ &rarr; done, using `assets/images/sm-johan-768x1024.webp` (section
+    currently commented out in `index.html`, see below).
   - The header/hero/footer mark and favicon are currently a trial logo
-    (`assets/primus-symbol-test2.svg` / `assets/favicon.png`). The original placeholder
-    SVG symbol is still defined (unused) in `index.html` for easy revert.
+    (`assets/branding/primus-symbol-test2.svg` / `assets/branding/favicon.png`). The
+    original placeholder SVG symbol is still in `assets/branding/favicon.svg` (unused)
+    for easy revert.
+
+## Assets folder structure
+
+- `assets/branding/` &ndash; the site's own mark/favicon (current + old placeholder versions).
+- `assets/images/` &ndash; photos used on the page (hero, portrait).
+- `assets/logos/` &ndash; portfolio company logos for the Investeringar band.
+- `assets/fonts/` &ndash; self-hosted web fonts.
+- `assets/originals/` &ndash; raw, as-downloaded source files (uncompressed photo, early logo
+  drafts) kept locally for reference. Not referenced by the site and gitignored, so it
+  only exists on this machine.
 
 ## Om Johan section
 
