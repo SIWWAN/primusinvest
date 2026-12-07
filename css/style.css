@@ -335,7 +335,7 @@ a { color: inherit; text-decoration: none; }
 .logo-track {
   display: flex;
   width: max-content;
-  animation: logo-scroll 34s linear infinite;
+  animation: logo-scroll 93.6s linear infinite;
 }
 
 .logo-marquee:hover .logo-track,
@@ -378,9 +378,27 @@ a { color: inherit; text-decoration: none; }
   transform: scale(1.05);
 }
 
+.logo-item--text span {
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-stretch: expanded;
+  font-size: 1.3rem;
+  color: var(--granite);
+  opacity: 0.55;
+  white-space: nowrap;
+  transition: opacity 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.logo-item--text:hover span,
+.logo-item--text:focus-visible span {
+  opacity: 1;
+  color: var(--navy);
+  transform: scale(1.05);
+}
+
 @keyframes logo-scroll {
   from { transform: translateX(0); }
-  to { transform: translateX(-16.6667%); }
+  to { transform: translateX(-33.3333%); }
 }
 
 @media (prefers-reduced-motion: reduce) {

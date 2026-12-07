@@ -38,16 +38,33 @@ The "Om Johan" section is temporarily commented out in `index.html` (search for
 ## Investeringar logo band
 
 The "Investeringar" section (`#investeringar`) shows portfolio company logos in an
-auto-scrolling band. Logo files live in `assets/logos/` (downloaded locally, not linked
-to the companies' own servers). To add/remove a company:
+auto-scrolling band (19 companies currently). Logo files live in `assets/logos/`
+(downloaded locally, not linked to the companies' own servers). Two companies
+(Halmos Labs, Meitner) have no suitable standalone logo graphic and are shown as a
+styled text item instead (`.logo-item.logo-item--text`) &ndash; see the next section.
 
-1. Add/remove its logo file in `assets/logos/`.
+To add/remove a company:
+
+1. Add/remove its logo file in `assets/logos/` (or use a `.logo-item--text` entry
+   instead of an `<img>` if no good logo is available).
 2. Update the real (first, non-`aria-hidden`) `.logo-pass` list in `index.html`.
 3. Mirror the same change in every duplicated `.logo-pass` (marked `aria-hidden="true"`)
-   &ndash; there are 6 total passes, which keeps the strip wide enough to loop seamlessly
+   &ndash; there are 3 total passes, which keeps the strip wide enough to loop seamlessly
    even on ultra-wide monitors.
-4. If you change the number of passes, update the `-16.6667%` value (`100% / passes`) in
+4. If you change the number of passes, update the `-33.3333%` value (`100% / passes`) in
    the `@keyframes logo-scroll` rule in `css/style.css`.
+5. The scroll speed is tuned as a constant velocity (px/s), not a fixed duration, so
+   adding/removing companies changes the pass width and the `animation` duration in
+   `.logo-track` needs re-tuning to keep the same visual speed (see the duration math
+   in the commit history for `93.6s` as a worked example).
+
+### Logos shown as text instead of an image
+
+- **Halmos Labs** &ndash; the site only has an abstract icon mark, no wordmark/company name
+  graphic.
+- **Meitner** &ndash; the only logo on meitner.com is a combined "EMM Labs & Meitner Audio"
+  badge with a solid colored background, which doesn't fit the band's transparent,
+  monochrome-able treatment.
 
 ## Domain setup (replaces the Google Sites steps in the brief)
 
