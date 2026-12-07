@@ -335,7 +335,7 @@ a { color: inherit; text-decoration: none; }
 .logo-track {
   display: flex;
   width: max-content;
-  animation: logo-scroll 93.6s linear infinite;
+  animation: logo-scroll 81.4s linear infinite;
 }
 
 .logo-marquee:hover .logo-track,
